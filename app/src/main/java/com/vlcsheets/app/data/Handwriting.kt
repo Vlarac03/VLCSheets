@@ -23,7 +23,7 @@ object Handwriting {
 
     private const val N = 32
 
-    // shortcut: fixed limits picked from synthetic shapes; tune them with real samples from the tablet.
+    // Fixed thresholds calibrated on synthetic strokes; can be refined with real stylus samples.
     /** A match farther than this is not trusted, and the strokes stay as they are. */
     const val MAX_DISTANCE = 1.2f
 

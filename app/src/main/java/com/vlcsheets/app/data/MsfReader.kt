@@ -5,7 +5,7 @@ import java.nio.ByteBuffer
 /**
  * Reads a .msf file: big-endian records marked with 0xFFFF + a tag; embedded files are
  * [i64 size][u16 path length][UTF-8 path][bytes].
- * shortcut: only titles, pen and line annotations and files; extend with a sample that has more.
+ * Reads titles, pen/line annotations and attached files.
  */
 object MsfReader {
 

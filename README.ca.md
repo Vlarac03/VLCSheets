@@ -20,7 +20,7 @@ _Captures, amb partitures de mostra fetes per a aquest projecte._
 
 ## Instal·lar
 
-Baixa l'APK de [Releases](../../releases) i obre'l a la tauleta. El primer cop, Android demana permís per instal·lar apps des del navegador.
+Baixa l'APK de [Releases](https://github.com/Vlarac03/VLCSheets/releases) i obre'l a la tauleta. El primer cop, Android demana permís per instal·lar apps des del navegador.
 
 ## Funcions
 
@@ -66,7 +66,7 @@ L'arbre complet de fitxers i com compilar-la a [docs/development.ca.md](docs/dev
 
 ## Versió
 
-Actual: **1.0.0**. Cada versió és a [Releases](../../releases).
+Actual: **1.0.0**. Cada versió és a [Releases](https://github.com/Vlarac03/VLCSheets/releases).
 
 ---
 

@@ -20,7 +20,7 @@ _Screenshots, with sample scores made for this project._
 
 ## Install
 
-Download the APK from [Releases](../../releases) and open it on your tablet. The first time, Android asks for permission to install apps from your browser.
+Download the APK from [Releases](https://github.com/Vlarac03/VLCSheets/releases) and open it on your tablet. The first time, Android asks for permission to install apps from your browser.
 
 ## Features
 
@@ -66,7 +66,7 @@ Full file tree and build instructions in [docs/development.md](docs/development.
 
 ## Version
 
-Current: **1.0.0**. Each version is in [Releases](../../releases).
+Current: **1.0.0**. Each version is in [Releases](https://github.com/Vlarac03/VLCSheets/releases).
 
 ---
 

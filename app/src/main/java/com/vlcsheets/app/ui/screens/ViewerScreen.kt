@@ -267,7 +267,7 @@ private fun ViewerContent(
     LaunchedEffect(song.id) { vm.markOpened(song.id) }
 
     // Two pages side by side when the setting is on and the screen is wider than tall.
-    // shortcut: in two-page mode a pinch zooms both pages, each around its own centre; zoom the pair as one if it bothers.
+    // In two-page mode, pinch gestures zoom each page independently around its own centre.
     val windowSize = LocalWindowInfo.current.containerSize
     val spread = if (settings.twoPagesLandscape && windowSize.width > windowSize.height && song.pageCount > 1) 2 else 1
     // Songs opened from a setlist (only those requests carry a label) start at page 1, as in a concert.

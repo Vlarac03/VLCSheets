@@ -20,7 +20,7 @@ _Capturas, con partituras de muestra hechas para este proyecto._
 
 ## Instalar
 
-Descarga el APK de [Releases](../../releases) y ábrelo en la tableta. La primera vez, Android pide permiso para instalar apps desde el navegador.
+Descarga el APK de [Releases](https://github.com/Vlarac03/VLCSheets/releases) y ábrelo en la tableta. La primera vez, Android pide permiso para instalar apps desde el navegador.
 
 ## Funciones
 
@@ -66,7 +66,7 @@ El árbol completo de archivos y cómo compilarla en [docs/development.es.md](do
 
 ## Versión
 
-Actual: **1.0.0**. Cada versión está en [Releases](../../releases).
+Actual: **1.0.0**. Cada versión está en [Releases](https://github.com/Vlarac03/VLCSheets/releases).
 
 ---
 
